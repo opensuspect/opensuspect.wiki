@@ -1,0 +1,1 @@
+This section contains the high level overview of how joining a game is handled by the server and clients.
