@@ -35,7 +35,7 @@ Returns a dictionary of all the files in all the given directories, matching the
 
 EXAMPLE:
 ```
-Resources.list(directories, extensions)
+list(directories: Dictionary, types: PoolStringArray) -> Dictionary
 >
 {
   "Folder 1":{
