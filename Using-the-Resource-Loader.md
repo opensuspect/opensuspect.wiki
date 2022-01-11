@@ -17,7 +17,7 @@ var directories: Dictionary = {
 ```
 
 An array of file extensions also needs to be defined. Files that don't have one of these defined extensions are ignored.  
-`var types: PoolStringArray = [".png",".svg"]`
+`var types: PoolStringArray = ["png","svg"]`
 
 The examples in the following sections will use the following variables:
 ```
@@ -26,7 +26,7 @@ var directories: Dictionary = {
      "Folder 2": "res://folders/folder2"
 }
 
-var types: PoolStringArray = [".png"]
+var types: PoolStringArray = ["png"]
 ```
 
 ## Functions
